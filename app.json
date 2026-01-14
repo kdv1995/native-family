@@ -1,7 +1,8 @@
 {
   "expo": {
     "name": "native-family",
-    "slug": "native-family",
+    "jsEngine": "hermes",
+    "slug": "family-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -36,6 +37,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d7ec6cb2-8f1f-4f86-b934-07753aa24966"
+      }
+    },
+    "owner": "kdv1995"
   }
 }
